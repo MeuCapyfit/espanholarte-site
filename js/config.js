@@ -68,10 +68,10 @@ export const CONFIG = {
       who: 'Para quem quer aprender no seu ritmo, com foco no que realmente precisa: viagem, trabalho, conversação, provas…',
       price: {
         rows: [
-          { label: 'Individual · 1x por semana', value: 'R$ 300', unit: '/mês' },
-          { label: 'Individual · 2x por semana', value: 'R$ 500', unit: '/mês' },
-          { label: 'Em dupla · 1x por semana', value: 'R$ 220', unit: '/mês por pessoa' },
-          { label: 'Em dupla · 2x por semana', value: 'R$ 370', unit: '/mês por pessoa' }
+          { label: 'Individual · 1x por semana', value: 'R$ 320', unit: '/mês' },
+          { label: 'Individual · 2x por semana', value: 'R$ 550', unit: '/mês' },
+          { label: 'Em dupla · 1x por semana', value: 'R$ 227', unit: '/mês por pessoa' },
+          { label: 'Em dupla · 2x por semana', value: 'R$ 387', unit: '/mês por pessoa' }
         ],
         note: ''
       },
