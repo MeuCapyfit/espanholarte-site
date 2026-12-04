@@ -70,12 +70,12 @@ const html = `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Espanholarte | Curso de espanhol para brasileiros com a Profa. Bettiana Navarro</title>
-<meta name="description" content="Curso de espanhol para brasileiros com professores nativos e método focado em comunicação. Escolha seu caminho: curso A1, aulas particulares ou em dupla, conversação e Espanhol para Viagens.">
+<meta name="description" content="Curso de espanhol para brasileiros com professores nativos e método focado em comunicação. Escolha seu caminho: curso A1, aulas particulares ou em dupla e conversação.">
 <meta name="theme-color" content="#FBF3E4">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Espanholarte | Espanhol para falar. Não para decorar.">
-<meta property="og:description" content="Curso de espanhol para brasileiros com a Profa. Bettiana Navarro, professora nativa do Uruguai. Quatro caminhos para o seu momento.">
+<meta property="og:description" content="Curso de espanhol para brasileiros com a Profa. Bettiana Navarro, professora nativa do Uruguai. Três caminhos para o seu momento.">
 <meta property="og:image" content="assets/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/favicon.png" type="image/png">
@@ -117,11 +117,10 @@ const html = `<!doctype html>
         <a class="btn btn--solid" href="#caminhos"><span>Escolher meu caminho</span>${ARROW}</a>
         <a class="btn btn--line" ${waAttrs()}>${WA_ICON}<span>Falar no WhatsApp</span></a>
       </div>
-      <ul class="hero__paths" aria-label="Os quatro caminhos">
+      <ul class="hero__paths" aria-label="Os três caminhos">
         <li><a href="#caminho-a1"><b>01</b> Do zero</a></li>
         <li><a href="#caminho-particular"><b>02</b> Personalizado</a></li>
         <li><a href="#caminho-conversacao"><b>03</b> Conversação</a></li>
-        <li><a href="#caminho-viagens"><b>04</b> Viagens</a></li>
       </ul>
     </div>
     <figure class="hero__photo">
@@ -152,7 +151,7 @@ const html = `<!doctype html>
       <div class="paths__head">
         <p class="kicker rv"><span>02</span><i></i><span>Modalidades</span></p>
         <h2 class="display rv" id="pT">Um espanhol para o <em>seu momento.</em></h2>
-        <p class="lead rv">Quatro caminhos. Escolha o que combina com o ponto em que você está agora.</p>
+        <p class="lead rv">Três caminhos. Escolha o que combina com o ponto em que você está agora.</p>
       </div>
       <div class="paths__list">${C.offers.map(pathHTML).join('')}
       </div>
@@ -210,7 +209,6 @@ ${C.about.bio.map(t => `          <p class="rv">${esc(t)}</p>`).join('\n')}
       </div>
       <div class="start__cta rv">
         <a class="btn btn--big" ${waAttrs()}>${WA_ICON}<span>Falar no WhatsApp</span></a>
-        <p class="start__note">O Espanhol para Viagens você compra direto pela Hotmart, no botão do curso.</p>
         <ul class="start__forms" data-forms hidden>
           <li><a href="#" data-form="particulares" hidden>Pré-inscrição: aulas particulares</a></li>
           <li><a href="#" data-form="a1" hidden>Pré-inscrição: curso A1</a></li>

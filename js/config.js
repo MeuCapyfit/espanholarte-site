@@ -21,7 +21,7 @@ export const CONFIG = {
     whatsappNumber: '',
     /* Instagram: handle visível nos materiais da cliente (@espanholarte). Confirmar o perfil final. */
     instagram: 'https://www.instagram.com/espanholarte/',
-    /* Checkout do Espanhol para Viagens (Hotmart), link oficial fornecido pela cliente. */
+    /* Checkout do Espanhol para Viagens (Hotmart). Curso fora do site desde dez/2026 (a cliente vai reformular); link guardado para quando voltar. */
     hotmartViagens: 'https://pay.hotmart.com/W92026469P?bid=1792007484203',
     /* Pré-inscrições (Google Forms atuais). Opcional: se preenchidos, aparecem em "Como começar". */
     forms: { particulares: '', a1: '', conversacao: '' }
@@ -93,7 +93,7 @@ export const CONFIG = {
       path: 'Quero destravar minha fala',
       name: 'Aulas de Conversação',
       who: 'Para quem já tem conhecimento do espanhol e quer treinar a fala, aprender expressões e gírias nativas e se divertir praticando.',
-      price: { rows: [{ label: '4 encontros', value: 'R$ 160', unit: '/mês' }], note: '' },
+      price: { rows: [{ label: '4 encontros', value: 'R$ 180', unit: '/mês' }], note: '' },
       facts: [
         '1 encontro por semana, de 60 minutos',
         'Turma reduzida, para garantir participação ativa',
@@ -103,20 +103,6 @@ export const CONFIG = {
       /* Horário do material atual. Conteúdo mutável: apague o texto para ocultar. */
       schedule: 'Horário atual da turma: sábados, 9h',
       cta: { type: 'whatsapp', label: 'Quero destravar minha fala', message: 'Olá, Bettiana! Quero saber mais sobre as aulas de conversação.' }
-    },
-    {
-      id: 'viagens',
-      theme: 'ink',
-      path: 'Vou viajar',
-      name: 'Espanhol para Viagens',
-      who: 'Para quem vai viajar e quer se preparar em espanhol.',
-      price: { rows: [{ label: 'À vista', value: 'R$ 147', unit: '' }], note: 'Condições de pagamento no checkout da Hotmart' },
-      facts: [
-        'Curso gravado',
-        'Compra direto pela Hotmart'
-      ],
-      details: [],
-      cta: { type: 'hotmart', label: 'Quero viajar falando', message: 'Olá, Bettiana! Quero saber mais sobre o Espanhol para Viagens.' }
     }
   ],
 
@@ -124,11 +110,11 @@ export const CONFIG = {
   faq: [
     {
       q: 'As aulas são online?',
-      a: 'Sim. As aulas particulares, o curso A1 e as aulas de conversação acontecem ao vivo pelo Google Meet. O Espanhol para Viagens é um curso gravado.'
+      a: 'Sim. As aulas particulares, o curso A1 e as aulas de conversação acontecem ao vivo pelo Google Meet.'
     },
     {
       q: 'Qual modalidade é a certa para mim?',
-      a: 'Se você está começando do zero, o caminho é o Curso A1. Se quer um plano feito sob medida, as aulas particulares ou em dupla. Se já tem uma base e quer treinar a fala, as aulas de conversação. E se a prioridade é uma viagem, o Espanhol para Viagens.'
+      a: 'Se você está começando do zero, o caminho é o Curso A1. Se quer um plano feito sob medida, as aulas particulares ou em dupla. E se já tem uma base e quer treinar a fala, as aulas de conversação.'
     },
     {
       q: 'Posso estudar em dupla?',
@@ -145,10 +131,6 @@ export const CONFIG = {
     {
       q: 'Existe contrato nas aulas particulares?',
       a: 'O contrato de 3 ou 6 meses é opcional.'
-    },
-    {
-      q: 'Como compro o Espanhol para Viagens?',
-      a: 'A compra é feita direto no checkout da Hotmart, pelo botão do curso nesta página.'
     },
     {
       q: 'Atende alunos de qualquer lugar do Brasil?',
